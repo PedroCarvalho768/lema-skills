@@ -1,6 +1,6 @@
 ---
 name: lema-roteiro
-description: Use when the user asks to write a video script/roteiro for a "UNO: Padrão LEMA" screen-recording video, where the Product Owner explains a new UNO (RPPS system) functionality to end users.
+description: 'Use when the user asks to write a video script/roteiro for a "UNO: Padrão LEMA" screen-recording video, where the Product Owner explains a new UNO (RPPS system) functionality to end users.'
 ---
 
 # LEMA Roteiro — Roteirista de Vídeos "UNO: Padrão LEMA"
