@@ -1,0 +1,21 @@
+{
+  "name": "lema-espec",
+  "displayName": "LEMA Espec",
+  "version": "1.0.0",
+  "description": "Turns a rascunho, e-mail, chat log or loose note into a Lean Technical Specification for LEMA Consultoria's Bitrix24. Hunts gaps and edge cases first (data origin, RPPS business rules, legacy impact) via a mandatory question phase, then writes the spec and publishes it as a copy-ready Artifact.",
+  "author": {
+    "name": "Pedro Carvalho",
+    "email": "pedrocarvalho@lemaef.com.br"
+  },
+  "license": "UNLICENSED",
+  "keywords": [
+    "lema",
+    "rpps",
+    "spec",
+    "especificacao",
+    "bitrix24",
+    "requirements",
+    "gap-analysis",
+    "productivity"
+  ]
+}

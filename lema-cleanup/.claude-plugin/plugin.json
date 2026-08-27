@@ -1,0 +1,20 @@
+{
+  "name": "lema-cleanup",
+  "displayName": "LEMA Cleanup",
+  "version": "1.0.0",
+  "description": "Repo-wide removal of dead code, unused dependencies, vestigial docs, unused assets, dead styles, dead routes, spent feature flags, dead test scaffolding, redundant type shims and duplicate code. Finds candidates with per-ecosystem detectors, applies keep-rules before cutting, and reverts anything that fails typecheck, tests or build.",
+  "author": {
+    "name": "Pedro Carvalho",
+    "email": "pedrocarvalho@lemaef.com.br"
+  },
+  "license": "MIT",
+  "keywords": [
+    "cleanup",
+    "dead-code",
+    "unused-dependencies",
+    "refactor",
+    "maintenance",
+    "enxugar",
+    "productivity"
+  ]
+}

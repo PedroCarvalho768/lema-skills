@@ -1,0 +1,21 @@
+{
+  "name": "lema-roteiro",
+  "displayName": "LEMA Roteiro",
+  "version": "1.0.0",
+  "description": "Writes the video script for a \"UNO: Padrao LEMA\" screen recording, where the Product Owner walks RPPS end users through a new UNO functionality. Flowing prose built for reading aloud, and it refuses to invent clicks the user did not describe.",
+  "author": {
+    "name": "Pedro Carvalho",
+    "email": "pedrocarvalho@lemaef.com.br"
+  },
+  "license": "UNLICENSED",
+  "keywords": [
+    "lema",
+    "rpps",
+    "uno",
+    "roteiro",
+    "video-script",
+    "screencast",
+    "product-communication",
+    "productivity"
+  ]
+}

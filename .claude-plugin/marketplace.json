@@ -1,0 +1,60 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "pedro-skills",
+  "description": "Pedro Carvalho's Claude Code skills and plugins",
+  "owner": {
+    "name": "Pedro Carvalho",
+    "email": "pedrocarvalho@lemaef.com.br",
+    "url": "https://github.com/PedroCarvalho768"
+  },
+  "metadata": {
+    "pluginRoot": "./"
+  },
+  "plugins": [
+    {
+      "name": "lema-beautify",
+      "description": "Builds and rebuilds websites that do not look AI-generated: browses the real design galleries in your Chrome, shops the component registries instead of reinventing them, then loops screenshotting and scoring the built page until it passes a hard anti-slop gate.",
+      "author": {
+        "name": "Pedro Carvalho"
+      },
+      "category": "design",
+      "source": "./lema-beautify"
+    },
+    {
+      "name": "lema-cleanup",
+      "description": "Repo-wide removal of dead code, unused dependencies, vestigial docs, dead routes and spent feature flags. Detector-driven, keep-rules before every cut, and anything that fails typecheck/tests/build is reverted automatically.",
+      "author": {
+        "name": "Pedro Carvalho"
+      },
+      "category": "productivity",
+      "source": "./lema-cleanup"
+    },
+    {
+      "name": "lema-espec",
+      "description": "Turns a rascunho, e-mail or chat log into a Lean Technical Specification for LEMA's Bitrix24. Hunts gaps and edge cases before writing, then publishes the spec as a copy-ready Artifact.",
+      "author": {
+        "name": "Pedro Carvalho"
+      },
+      "category": "productivity",
+      "source": "./lema-espec"
+    },
+    {
+      "name": "lema-releases",
+      "description": "Turns a list of deliveries and bug fixes into LEMA release communication: the customer notification for the UNO Central de Notificacoes plus the internal Bitrix feed post, kept aligned.",
+      "author": {
+        "name": "Pedro Carvalho"
+      },
+      "category": "productivity",
+      "source": "./lema-releases"
+    },
+    {
+      "name": "lema-roteiro",
+      "description": "Writes the video script for a \"UNO: Padrao LEMA\" screen recording, where the Product Owner explains a new UNO functionality to RPPS end users.",
+      "author": {
+        "name": "Pedro Carvalho"
+      },
+      "category": "productivity",
+      "source": "./lema-roteiro"
+    }
+  ]
+}

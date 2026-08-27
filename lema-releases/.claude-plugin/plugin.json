@@ -1,0 +1,20 @@
+{
+  "name": "lema-releases",
+  "displayName": "LEMA Releases",
+  "version": "1.0.0",
+  "description": "Turns a list of technical deliveries, specs and bug fixes into LEMA release communication: the customer-facing notification for the UNO Central de Notificacoes plus the internal Bitrix feed post, kept strictly aligned with each other.",
+  "author": {
+    "name": "Pedro Carvalho",
+    "email": "pedrocarvalho@lemaef.com.br"
+  },
+  "license": "UNLICENSED",
+  "keywords": [
+    "lema",
+    "rpps",
+    "release-notes",
+    "changelog",
+    "bitrix24",
+    "product-communication",
+    "productivity"
+  ]
+}

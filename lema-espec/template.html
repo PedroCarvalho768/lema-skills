@@ -1,0 +1,148 @@
+<title>{{TITLE}}</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --ink: #1a1a1a;
+    --muted: #6b6b6b;
+    --btn-bg: #1a1a1a;
+    --btn-ink: #ffffff;
+    --btn-bg-hover: #333333;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #1a1a1a;
+      --ink: #f0f0f0;
+      --muted: #a0a0a0;
+      --btn-bg: #f0f0f0;
+      --btn-ink: #1a1a1a;
+      --btn-bg-hover: #cfcfcf;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #1a1a1a;
+    --ink: #f0f0f0;
+    --muted: #a0a0a0;
+    --btn-bg: #f0f0f0;
+    --btn-ink: #1a1a1a;
+    --btn-bg-hover: #cfcfcf;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Georgia", "Times New Roman", serif;
+    font-size: 15.5px;
+    line-height: 1.7;
+    margin: 0;
+    padding: 56px 20px 100px;
+    display: flex;
+    justify-content: center;
+  }
+  main {
+    width: 100%;
+    max-width: 680px;
+  }
+
+  .toolbar {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 24px;
+  }
+  button#copy-btn {
+    font-family: system-ui, sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    background: var(--btn-bg);
+    color: var(--btn-ink);
+    border: none;
+    border-radius: 6px;
+    padding: 8px 16px;
+    cursor: pointer;
+  }
+  button#copy-btn:hover { background: var(--btn-bg-hover); }
+  button#copy-btn:focus-visible { outline: 2px solid var(--muted); outline-offset: 2px; }
+
+  #doc p { margin: 0 0 14px; }
+  #doc .heading { margin: 0 0 14px; }
+  #doc .heading:not(:first-child) { margin-top: 26px; }
+  #doc strong { font-weight: 700; }
+  #doc ul, #doc ol { margin: 0 0 14px; padding-left: 22px; }
+  #doc li { margin-bottom: 4px; }
+</style>
+
+<main>
+  <div class="toolbar">
+    <button id="copy-btn" type="button">Copiar tudo</button>
+  </div>
+
+  <div id="doc">
+<!--
+  PREENCHER AQUI com a especificação, replicando ESTA estrutura de tags
+  (parágrafos <p>, <strong> nos títulos/chaves, <ul><li> nas listas).
+  Copiar o padrão do exemplo abaixo, um bloco por seção. Remover
+  "Nota Técnica" se não houver nada relevante, conforme a regra do SKILL.md.
+-->
+<p class="heading"><strong>ESPECIFICAÇÃO DA DEMANDA</strong></p>
+
+<p><strong>TIPO:</strong> {{TIPO}}<br>
+<strong>SOLICITANTE:</strong> {{SOLICITANTE}}<br>
+<strong>SETOR:</strong> {{SETOR}}</p>
+
+<p class="heading"><strong>1. CONTEXTO DE NEGÓCIO (O PORQUÊ)</strong></p>
+<p><strong>Cenário:</strong> {{CENARIO}}</p>
+<p><strong>Objetivo:</strong> {{OBJETIVO}}</p>
+
+<p class="heading"><strong>2. VISUAL E REFERÊNCIAS</strong></p>
+<p><strong>Caminho no Sistema:</strong> {{CAMINHO}}</p>
+<p><strong>Referência Visual:</strong> {{REFERENCIA}}</p>
+
+<p class="heading"><strong>3. COMPORTAMENTO E REGRAS (O QUE FAZER)</strong></p>
+<p><strong>Fluxo Esperado:</strong></p>
+<ul>
+<li>{{PASSO_1}}</li>
+<li>{{PASSO_2}}</li>
+</ul>
+
+<p><strong>Regras de Negócio e Técnicas:</strong></p>
+<ul>
+<li><strong>R1 ({{NOME_CURTO}}):</strong> {{DESCRICAO}}</li>
+<li><strong>R2 ({{NOME_CURTO}}):</strong> {{DESCRICAO}}</li>
+</ul>
+
+<p><strong>Nota Técnica:</strong> {{NOTA_TECNICA}}</p>
+
+<p class="heading"><strong>4. CRITÉRIOS DE ACEITE (VALIDAÇÃO)</strong></p>
+<ul>
+<li>{{CRITERIO_1}}</li>
+<li>{{CRITERIO_2}}</li>
+</ul>
+  </div>
+</main>
+
+<script>
+  const copyBtn = document.getElementById('copy-btn');
+  const doc = document.getElementById('doc');
+
+  copyBtn.addEventListener('click', async () => {
+    const html = doc.innerHTML;
+    const text = doc.innerText;
+    try {
+      await navigator.clipboard.write([
+        new ClipboardItem({
+          'text/html': new Blob([html], { type: 'text/html' }),
+          'text/plain': new Blob([text], { type: 'text/plain' })
+        })
+      ]);
+      copyBtn.textContent = 'Copiado!';
+    } catch (err) {
+      try {
+        await navigator.clipboard.writeText(text);
+        copyBtn.textContent = 'Copiado (texto simples)';
+      } catch (err2) {
+        copyBtn.textContent = 'Falhou — selecione e copie manualmente';
+      }
+    }
+    setTimeout(() => { copyBtn.textContent = 'Copiar tudo'; }, 2200);
+  });
+</script>
